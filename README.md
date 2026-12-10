@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Ashera</h1>
-  <p><strong>I build Windows tools that make everyday work easier.</strong></p>
-  <p>My projects cover multilingual desktop interfaces, inventory workflows, and experiments with AI that runs locally.</p>
+  <p><strong>Software &amp; Design</strong></p>
+  <p>Personal projects &amp; experiments</p>
   <p>
     <img src="https://img.shields.io/badge/Windows_Tools-2563EB?style=flat-square" alt="Windows Tools">
     <img src="https://img.shields.io/badge/Localization-0D9488?style=flat-square" alt="Localization">
