@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ashera-dark.svg">
-  <img src="./assets/ashera-light.svg" width="560" alt="Ashera — Software &amp; Design">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byashera/byashera/78085cfc292c3cbab6ab4d0d6c874e9da3433e94/assets/ashera-dark.svg">
+  <img src="https://raw.githubusercontent.com/byashera/byashera/78085cfc292c3cbab6ab4d0d6c874e9da3433e94/assets/ashera-light.svg" width="560" alt="Ashera — Software &amp; Design">
 </picture>
 
 ## ✦ Selected work
